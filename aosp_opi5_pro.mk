@@ -36,6 +36,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/tablet_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/tablet_core_hardware.xml
 
+$(call inherit-product, vendor/carapps/carapps.mk)
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_DEVICE := opi5_pro
 PRODUCT_NAME := aosp_opi
